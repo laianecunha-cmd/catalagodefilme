@@ -55,11 +55,11 @@ main {
     padding: 25px;
     border-radius: 12px;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
-    transition: transform 0.3s, box-shadow 0.3s;
     width: 100%;
     max-width: 450px;
     justify-self: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 /* POSIÇÃO DOS FILMES */
@@ -80,21 +80,13 @@ main {
     justify-self: center;
 }
 
-/* EFEITO AO PASSAR O MOUSE */
-.filme-1:hover,
-.filme-2:hover,
-.filme-3:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(229, 9, 20, 0.3);
-}
-
 /* TÍTULOS */
-.título-caso-39,
-.título-filme-1,
-.título-filme-2 {
+.filme-1 h2,
+.filme-2 h2,
+.filme-3 h2 {
     color: #e50914;
     font-size: 25px;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
     text-transform: uppercase;
 }
 
@@ -106,20 +98,33 @@ main {
     max-width: 350px;
     height: 230px;
     object-fit: contain;
-    border-radius: 10px;
-    margin: 0 auto 18px;
     display: block;
+    margin: 0 auto 15px;
+    border-radius: 10px;
 }
 
-/* DESCRIÇÕES */
+/* DESCRIÇÕES DE CADA FILME */
 .filme-1 p,
 .filme-2 p,
 .filme-3 p {
+    display: block;
+    width: 100%;
     color: #dddddd;
     font-size: 15px;
     line-height: 1.8;
     text-align: justify;
     margin-top: 10px;
+    padding: 12px;
+    background-color: #303030;
+    border-radius: 8px;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.filme-1:hover,
+.filme-2:hover,
+.filme-3:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(229, 9, 20, 0.3);
 }
 
 /* RODAPÉ */
