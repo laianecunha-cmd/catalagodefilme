@@ -1,27 +1,161 @@
-body {
-    background-color: white;
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CABEÇALHO */
 .cabeçalho {
-    margin-bottom: 0px;
+    background-color: #080808;
     display: flex;
-    justify-content: space-around;
     align-items: center;
-    border: 2px solid white;
-    background-size: cover;
-    background-position: 50% 75%;
+    justify-content: space-between;
+    padding: 20px 8%;
+    border-bottom: 3px solid #e50914;
 }
 
 .cabeçalho-título {
-    color: black;
-    font-size: 80px;
-    font-family: "Irish grover";
-    background-color: rgba(229, 246, 229, 0.8);
-    border: 2px solid rgb (20, 55, 20);
-    padding: 20px;
-    padding-top: 10px;
-    border-radius: 5px;
-
+    color: #e50914;
+    font-size: 40px;
+    font-weight: bold;
 }
 
-.imagen-logo
+.imagen-logo {
+    width: 90px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ÁREA DOS FILMES */
+main {
+    padding: 40px 8%;
+}
+
+.filme {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.filme-1,
+.filme-2,
+.filme-3 {
+    background-color: #242424;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.filme-1:hover,
+.filme-2:hover,
+.filme-3:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(229, 9, 20, 0.3);
+}
+
+/* TÍTULOS DOS FILMES */
+.título-caso-39,
+.título-filme-1,
+.título-filme-2,
+.título-filme-3 {
+    color: #e50914;
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* IMAGENS DOS FILMES */
+.imagen-filme-1,
+.imagen-filme-2,
+.imagen-filme-3 {
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* RESUMOS */
+.filme-1 p,
+.filme-2 p,
+.filme-3 p {
+    color: #dddddd;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* RODAPÉ */
+.rodapé {
+    background-color: #080808;
+    border-top: 3px solid #e50914;
+    padding: 25px;
+    text-align: center;
+}
+
+.rodapé p {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.rodapé a {
+    display: inline-block;
+    margin: 10px 15px;
+}
+
+.rodapé img {
+    width: 90px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.rodapé img:hover {
+    transform: scale(1.15);
+}
+
+/* RESPONSIVIDADE PARA CELULAR */
+@media (max-width: 700px) {
+
+    .cabeçalho {
+        padding: 15px 5%;
+    }
+
+    .cabeçalho-título {
+        font-size: 30px;
+    }
+
+    .imagen-logo {
+        width: 65px;
+        height: 55px;
+    }
+
+    main {
+        padding: 25px 5%;
+    }
+
+    .filme {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-filme-1,
+    .imagen-filme-2,
+    .imagen-filme-3 {
+        height: auto;
+    }
+}
