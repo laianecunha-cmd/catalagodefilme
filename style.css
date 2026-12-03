@@ -1,135 +1,36 @@
 
-/* FUNDO */
-body {
-    background-color: #111;
-    color: white;
-    font-family: Arial, sans-serif;
-    margin: 0;
+/* DESCRIÇÕES DOS FILMES */
+.filme-1 p,
+.filme-2 p,
+.filme-3 p {
+    color: #f1f1f1;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #303030;
+    border-radius: 8px;
 }
 
-/* CABEÇALHO */
-.cabeçalho {
-    background-color: #080808;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
-    border-bottom: 3px solid red;
-}
-
-.cabeçalho-título {
-    color: red;
-    font-size: 40px;
-}
-
-.imagen-logo {
-    width: 100px;
-    height: 80px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-/* ORGANIZAÇÃO DOS FILMES */
-.filme {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: flex-start;
-    gap: 40px;
-    padding: 40px 20px;
-}
-
-/* CARTÕES */
-.filme-1,
-.filme-2,
-.filme-3 {
-    background-color: #222;
-    width: 40%;
-    min-width: 280px;
-    padding: 20px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.15);
-}
-
-/* IMAGENS */
-.imagen-filme-1,
-.imagen-filme-2,
-.imagen-filme-3 {
-    width: 100%;
-    height: 260px;
-    object-fit: contain;
-    border-radius: 10px;
-    display: block;
-    margin: 0 auto 20px;
-}
-
-/* TÍTULOS */
+/* DESTAQUE DOS TÍTULOS */
 .título-caso-39,
 .título-filme-1,
 .título-filme-2,
 .título-filme-3 {
-    color: #ff2525;
-    font-size: 26px;
-    margin-bottom: 20px;
-}
-
-/* TEXTOS */
-.filme-1 p,
-.filme-2 p,
-.filme-3 p {
-    color: #ddd;
-    font-size: 16px;
-    line-height: 1.7;
-    text-align: justify;
-}
-
-/* EFEITO DOS CARTÕES */
-.filme-1:hover,
-.filme-2:hover,
-.filme-3:hover {
-    transform: scale(1.03);
-    transition: 0.3s;
-    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.4);
-}
-
-/* RODAPÉ */
-.rodapé {
-    background-color: #080808;
-    border-top: 3px solid red;
+    color: #ff3030;
+    font-size: 25px;
     text-align: center;
-    padding: 25px;
+    margin-bottom: 18px;
 }
 
-.rodapé p {
-    color: white;
-}
-
-.rodapé img {
-    width: 90px;
-    height: 55px;
+/* ORGANIZAÇÃO DAS IMAGENS */
+.imagen-filme-1,
+.imagen-filme-2,
+.imagen-filme-3 {
+    width: 100%;
+    height: 250px;
     object-fit: contain;
-    margin: 10px 15px;
-}
-
-/* CELULAR */
-@media (max-width: 700px) {
-    .cabeçalho {
-        padding: 15px;
-    }
-
-    .cabeçalho-título {
-        font-size: 28px;
-    }
-
-    .filme {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .filme-1,
-    .filme-2,
-    .filme-3 {
-        width: 85%;
-    }
+    display: block;
+    margin: 0 auto;
 }
